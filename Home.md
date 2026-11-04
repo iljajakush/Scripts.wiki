@@ -14,4 +14,4 @@ When you encounter a bug, deactivate all scripts and try again to see if it's sc
 
 *   Once you have installed, top right of home page you'll see a new icon, where you'll be able to access the options
 
-[[https://github.com/iljakush/Scripts/blob/main/EF1F3B7D-943C-40EE-89C7-1354F5747EAB.png?raw=true|alt=Game UI]]
+<img src="https://github.com/iljakush/Scripts/blob/main/EF1F3B7D-943C-40EE-89C7-1354F5747EAB.png?raw=true" width="700">
