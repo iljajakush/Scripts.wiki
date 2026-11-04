@@ -13,3 +13,4 @@ They give you a lot more info and flexibility on what appears in game, giving ti
 When you encounter a bug, deactivate all scripts and try again to see if it's script related, do not report to KK bugs that stem from scripts.
 
 *   Once you have installed, top right of home page you'll see a new icon, where you'll be able to access the options
+https://raw.githubusercontent.com/iljajakush/Scripts/refs/heads/main/EF1F3B7D-943C-40EE-89C7-1354F5747EAB.png
