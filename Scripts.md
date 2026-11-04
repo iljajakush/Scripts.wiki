@@ -1,9 +1,4 @@
 # My Scripts
 
-### Hentai Heroes & MangaRPG - Manga Style Header (With Timer)
-*   [Install Script](ССЫЛКА_НА_RAW_GIST_С_ТАЙМЕРОМ)
-*   [Source Code](ССЫЛКА_НА_СТРАНИЦУ_GIST_С_ТАЙМЕРОМ)
-
-### Hentai Heroes & MangaRPG - Manga Style Header (Without Timer)
-*   [Install Script](https://github.com/iljakush/Scripts/raw/main/HH-MangaRPG-Header-No-Timer.user.js)
-*   [Source Code](https://github.com/iljakush/Scripts/blob/main/HH-MangaRPG-Header-No-Timer.user.js)
+[HH-MangaRPG-Header-pop-timer.user.js](https://github.com/user-attachments/files/34399418/HH-MangaRPG-Header-pop-timer.user.js)
+[HH-MangaRPG-Header-No-Timer.user.js](https://github.com/user-attachments/files/34399420/HH-MangaRPG-Header-No-Timer.user.js)
